@@ -1,0 +1,18 @@
+[
+    {
+        "ID": 1,
+        "Name": "Moiz",
+        "Age": 21,
+        "Text": "hellow gyfjyaky ajdhfkjahdfk ahkdhfkjahjk okajshdfkj",
+        "Username": "moiz",
+        "PasswordHash": "$2b$12$M9/2e3JSv59FfZpQ8qUfw.HV88CPNShqbYhk1WFCwgAHaNNh55smK"
+    },
+    {
+        "ID": 3,
+        "Name": "hamza",
+        "Age": 22,
+        "Text": "hellow mdhfjkahjk",
+        "Username": "hamzaali",
+        "PasswordHash": "$2b$12$WQ2kik5VigsDa5ixTG3qP.cM7PgVd93Pn0eXJFcsXDIetwV9UyAjW"
+    }
+]
